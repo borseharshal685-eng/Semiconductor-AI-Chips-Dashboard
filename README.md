@@ -5,12 +5,12 @@ An interactive Power BI project exploring the semiconductor and AI chip industry
 ## Dashboard Preview
 
 ### Semiconductor Industry Overview
-![Semiconductor Industry Dashboard](screenshots/semiconductor-industry-overview.webp)
+![Semiconductor Industry Dashboard](Screenshot%202026-12-20%20135802.png)
 
 ### AI Chip Market Analysis
-![AI Chip Market Analysis Dashboard](screenshots/ai-chip-market-analysis.webp)
+![AI Chip Market Analysis Dashboard](Screenshot%202026-12-20%20135816.png)
 
-> Screenshots are stored in the `screenshots/` folder. Open the Power BI report for interactive filtering and drill-down.
+Open the Power BI report for interactive filtering and drill-down.
 
 ## Dashboard Highlights
 
@@ -23,7 +23,7 @@ An interactive Power BI project exploring the semiconductor and AI chip industry
 
 ## Data Sources
 
-The project dataset includes these CSV files:
+The project includes five CSV datasets:
 
 - `ai_chip_market.csv`
 - `chip_companies_financials.csv`
@@ -39,29 +39,17 @@ The project dataset includes these CSV files:
 - CSV datasets
 - Data visualization and business intelligence
 
-## Repository Structure
+## Repository Contents
 
-```
-Semiconductor-AI-Chips-Dashboard/
-├── data/
-│   ├── ai_chip_market.csv
-│   ├── chip_companies_financials.csv
-│   ├── chip_prices.csv
-│   ├── export_controls.csv
-│   └── fab_capacity.csv
-├── screenshots/
-│   ├── semiconductor-industry-overview.webp
-│   └── ai-chip-market-analysis.webp
-├── dashboard/
-│   └── Total Ai Chips Dashboard.pbix
-└── README.md
-```
+- `Total Ai Chips Dashboard.pbix` — interactive Power BI report
+- Two PNG dashboard screenshots — visual previews
+- Five CSV files — source datasets used in the report
 
 ## How to Use
 
-1. Download the `.pbix` report from the `dashboard/` folder.
+1. Download `Total Ai Chips Dashboard.pbix`.
 2. Open it using Microsoft Power BI Desktop.
-3. If Power BI asks for data locations, point the queries to the CSV files in `data/`.
+3. If Power BI asks for data locations, point the queries to the five CSV files in this repository.
 4. Use the slicers to explore years, vendors, segments, countries, and chip names.
 
 ## Purpose
